@@ -1,0 +1,74 @@
+
+Password-expiry alert
+**Subject:** Action required: password expires in 60 minutes  
+**From:** IT Security <it-security@[training-domain.example]>  
+**Body:**  
+Hello [First Name],  
+
+Your password will expire at [Time] today. If it is not renewed, access to email and internal applications may be interrupted.  
+
+[ACTION BUTTON: Renew Password]
+
+Please complete this by [Deadline].  
+
+IT Support
+
+---
+
+Unusual sign-in attempt
+**Subject:** URGENT: Confirm a recent sign-in  
+**From:** Account Protection <account-security@[training-domain.example]>  
+**Body:**  
+We detected an unrecognized sign-in from [City, Country] at [Time].
+
+Review this activity immediately:
+[ACTION BUTTON: Review Sign-In]
+
+If you do not respond within 30 minutes, we may temporarily lock the account.
+
+Account Security Team
+
+---
+
+3. Executive document request
+**Subject:** 10-minute review needed before board meeting  
+**From:** [Executive Name] <[executive-name]@[training-domain.example]>  
+**Body:**  
+[First Name],
+
+I need you to review the attached document before the board meeting. Please open it and confirm the figures before [Deadline].
+
+[ATTACHMENT: Board-Pack-Update.docx]
+
+This is confidential, so don’t forward it.
+
+[Executive Name]
+
+---
+
+4. Payroll information deadline
+**Subject:** Final notice: payroll change pending  
+**From:** Payroll Operations <payroll@[training-domain.example]>  
+**Body:**  
+Our payroll system was unable to confirm your direct-deposit details.  
+
+Your update must be submitted by [Deadline] to avoid delaying this month’s payment:
+
+[ACTION BUTTON: Update Payroll Details]
+
+Payroll Operations  
+[Organization Name]
+
+---
+
+5. Shared file access issue
+**Subject:** Expiring access: [Document Name]  
+**From:** Collaboration Alerts <notifications@[training-domain.example]>  
+**Body:**  
+You have been granted access to **[Document Name]**, but it expires in 15 minutes.
+
+[ACTION BUTTON: Open Document]
+
+The owner asked that you review it immediately. Your access will be removed after the deadline.
+
+Collaboration Security
