@@ -14,13 +14,13 @@ Desktop building and support utilizing Windows, MacOS, and Linux systems.
 
 ## Software Experience
 
-> VMWare - 1 year
+> VMWare - 2 year
 > 
-> Microsoft Office - 10 years
+> Microsoft Office - 10+ years
 > 
-> VScode - 1 year
+> VScode - 2 year
 > 
-> GitHub - 1 year
+> GitHub - 2 year
 > 
 > Learning isn't something you finish, it is something you do.
 
@@ -40,7 +40,7 @@ The next step is always the most important.
 
 #### Languages
 
-*   Python - 1 year
+*   Python - 2 year
 *   HTML - 1 year
 
 
