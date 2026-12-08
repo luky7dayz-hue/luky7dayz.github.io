@@ -7,11 +7,22 @@ layout: default
 <p> introduction </p> 
 
 <p> I recovered files from an old USB drive, I loaded roughly 2.7 GB of random photos, txt files, and mp3 files to the storage device than formatted the device. After that, I loaded it into FTK imager and made an image of it. This allows anyone who needs the USB to safely use it without contaminating the evidence. </p>
-
+<p> As a side note, if you need to check a suspicious USB you can use software like FTK imager and containers to safely check the contents before using the USB. But for security purposes you should never plug in data sticks that come from outside the organization.</p>
 <p> <img src="DataR1.png" alt="Company Logo" width="600" height="400"> </p>
+<p> The initial size of the storage drive pre wipe</p>
 <p> <img src="DataR2.png" alt="Company Logo" width="600" height="400"> </p>
+<p> Note: after recovery, I changed the data from .001 files to .dd files</p>
 <p> <img src="DataR3.png" alt="Company Logo" width="600" height="400"> </p>
+<p> From the first segment only 405 MB of data was lost, with the remaining amount recoverable</p>
 <p> <img src="DataR4.png" alt="Company Logo" width="600" height="400"> </p>
+<p> Recovering roughly 100 MB to test reconstruction </p>
 <p> <img src="DataR5.png" alt="Company Logo" width="600" height="400"> </p>
+<p> The second segment had the rest of the files, so a total of 405 MB were unrecoverable, or roughly 15% </p>
 <p> <img src="DataR6.png" alt="Company Logo" width="600" height="400"> </p>
+<p> Verifying picture quality </p>
 <p> <img src="DataR7.png" alt="Company Logo" width="600" height="400"> </p>
+<p> And verifying details are still available.</p>
+
+<p> Conclusion</p>
+
+<p> Data recovery is quite easy depending on the complexity of the file and the storage used. To truly destroy any sensitive data it is best to use multi-pass overwrite tools if you want to reuse the drives, or physical destruction if you don't</p>
